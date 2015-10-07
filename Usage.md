@@ -8,7 +8,7 @@
 6. Ok
 
 ## Loading File Saved via Plugin
-1. Open As
+1. File > Open As
 2. Select XXX Plugin as type (to the right of "File name" field)
 3. Select file
 4. Select desired mipmap loading options if applicable
