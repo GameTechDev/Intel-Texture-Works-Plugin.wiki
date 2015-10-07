@@ -7,7 +7,7 @@
 5. Select desired plugin options and preview as necessary
 6. Ok
 
-## Loading File Saved via Plugin
+## Loading Files Saved via Plugin
 1. File > Open As
 2. Select XXX Plugin as type (to the right of "File name" field)
 3. Select file
