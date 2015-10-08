@@ -44,7 +44,7 @@
 
 ***
 
-**Q: What are the HW requirements for BCn**
+**Q: What are the HW requirements for BCn?**
 
 **A1:** Older graphics (< DX10) won't support newer BC6 and BC7
 
@@ -52,6 +52,6 @@
 
 ***
 
-**Q: Is a Mac version available**
+**Q: Is a Mac version available?**
 
 **A:** No, not at this time
