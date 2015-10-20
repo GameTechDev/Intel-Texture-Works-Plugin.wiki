@@ -9,6 +9,7 @@
 |IrfanView| BC1,3| - | - |
 |DirectExTex (library)|ALL|Yes|Yes|
 |Windows Preview|BC1,3| - | Yes|
-|Unreal UE4|No BC7 file load<br>BC7 Available at Build| Yes | - |
+|Unreal UE4|No BC7 file load<br>BC007 Available at Build| Yes | - |
 |Unity5| No BC7 file load| - | - |
 |GIMP| BC1,3,4,5| Yes | Yes |
+
