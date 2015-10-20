@@ -1,4 +1,4 @@
-# Welcome to the ITS-Beta-Test wiki!
+# Welcome to the ITS-Beta-Test Wiki!
 
 Intel is working to extend Photoshop* to take advantage of the latest image compression methods (BCn/DXT) via plugin. The purpose of this plugin is to provide a tool for artists to access superior compression results at optimized compression speeds within Photoshop*.
 
@@ -9,7 +9,7 @@ Intel is working to extend Photoshop* to take advantage of the latest image comp
 * Runs within established content tool
 * Pluggable architecture for future compression schemes
 
-# Key Features
+## Key Features
 * Multiple image format support for BCn,
 * Save with DirectX10 extended header for sRGB
 * Read DirectX10 extended header DDS files into Photoshop*
