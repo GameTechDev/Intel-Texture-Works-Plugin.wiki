@@ -1,6 +1,6 @@
 | Application | BC Formats | sRGB | BC with non 4-Pixel Format|
 |--------|:--------:|:--------:|:--------:|
-|Photoshop + ITS Plugin|ALL|ALL|ALLLL|
+|Photoshop + ITS Plugin|ALL|ALL|ALL|
 |Visual Studio 2013|ALL|Yes| - |
 |3ds Max| No BC7 <br> Others TBD| - | - |
 |Maya 2015| BC7 | Yes | - |
