@@ -1,4 +1,4 @@
-| Application | BC Formats | sRGB | BC with non 4-Pixel Format|
+| Application | BC Formats | sRGB | BC Textures<br>Not Divisible by 4|
 |--------|:--------:|:--------:|:--------:|
 |Photoshop + ITS Plugin|ALL|ALL|ALL|
 |Visual Studio 2013|ALL|Yes| - |
