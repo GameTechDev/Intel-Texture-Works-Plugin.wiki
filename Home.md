@@ -1,4 +1,4 @@
-# Welcome to the Intel&reg; Texture Works Beta-Test Wiki!
+# Intel&reg; Texture Works Beta-Test Wiki!
 
 Intel is working to extend Photoshop* to take advantage of the latest image compression methods (BCn/DXT) via plugin. The purpose of this plugin is to provide a tool for artists to access superior compression results at optimized compression speeds within Photoshop*.
 
