@@ -1,0 +1,1 @@
+* Other names and brands may be claimed by their owners
