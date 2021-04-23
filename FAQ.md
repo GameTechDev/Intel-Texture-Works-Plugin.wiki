@@ -1,4 +1,4 @@
-**Q: Will you port to X**
+**Q: Will you port to X?**
 
 **A:** This project is for exposing the texture compression implementation of https://github.com/GameTechDev/ISPCTextureCompressor in Photoshop. Support for additional applications is outside the scope of this project.
 
