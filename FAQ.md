@@ -1,3 +1,7 @@
+**Q: Will you port to X**
+
+**A:** This project is for exposing the texture compression implementation of https://github.com/GameTechDev/ISPCTextureCompressor in Photoshop. Support for additional applications is outside the scope of this project.
+
 **Q: Why do We Still Need Texture Compression?**
 
 **A:** Demand for more realism in games via textures has increased with every new graphics hardware improvement. Effective texture memory management (compression), is still required to keep pace with this demand.
@@ -22,7 +26,8 @@
 
 **A:** You can assign the texture to your object in any app that supports the chosen BCn format
 
-***
+**Q: Will you port this to X**
+**A:** This project is specifically for photoshop
 
 **Q: What Game Engines Support DDS?**
 
